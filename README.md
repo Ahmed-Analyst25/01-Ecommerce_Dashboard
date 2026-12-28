@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="carto-hero.gif" alt="Carto E-commerce Intelligence: MySQL, Power BI, 7 tables, 15 SQL exercises and 3 analytical views" width="100%"/>
+<img src="carto-hero.gif" alt="Carto Commerce Intelligence: animated data model, SQL analysis and Power BI workflow; 7 data tables, 15 SQL exercises and 3 report views" width="100%"/>
 
 ![MySQL](https://img.shields.io/badge/MySQL-Relational%20Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Report%20Design-F2C811?style=for-the-badge&logo=powerbi&logoColor=171717)
 ![SQL](https://img.shields.io/badge/SQL-15%20Exercises-1B6B5D?style=for-the-badge)
 
-**From relational data to business insight.**
+**An end-to-end e-commerce analytics case study.**
 
-A portfolio training project combining MySQL, analytical SQL and an editable Power BI report.
+MySQL relational modeling · analytical SQL · Power BI report design
 
-[Report experience](#02--report-experience) · [Data model](#03--data-model) · [SQL analysis](#04--sql-analysis) · [Explore the project](#05--explore-the-project)
+[Case study](#01--project-at-a-glance) · [Report experience](#02--report-experience) · [Data model](#03--data-model) · [SQL analysis](#04--sql-analysis) · [Explore the project](#05--explore-the-project)
 
 [**Open Power BI file**](Solution_Report/Graduate_Project_Dashboard.pbix) &nbsp; | &nbsp; [**View SQL solution**](Solution_Report/GraduateProjectSQlFile.sql)
 
@@ -20,7 +20,7 @@ A portfolio training project combining MySQL, analytical SQL and an editable Pow
 
 ## 01 / Project at a glance
 
-Carto E-Commerce explores what an online retailer can learn from its sales, customers and product portfolio. The project connects a seven-table MySQL database, analytical SQL exercises and an editable Power BI report.
+Carto E-Commerce explores a retailer’s sales, customer behavior and product performance using training data. The project brings together three layers: the relational database, 15 SQL analysis exercises and an editable Power BI report.
 
 | Business lens | Business question |
 | :--- | :--- |
@@ -32,9 +32,9 @@ Carto E-Commerce explores what an online retailer can learn from its sales, cust
 
 ## 02 / Report experience
 
-The supplied Power BI report uses one report canvas, **E-Commerce Reports**, with four named bookmarks: a landing page, a summary report, a customers report and a products report. Buttons and bookmark states organize the three analytical views.
+The editable Power BI report uses one canvas, **E-Commerce Reports**. Four bookmarks provide navigation between a landing page and three analytical views: Summary, Customers and Products.
 
-<img src="carto-report-tour.gif" alt="Animated guide to the Summary, Customers and Products report views" width="100%"/>
+<img src="carto-report-tour.gif" alt="Animated report guide: sales performance, customer intelligence and product strategy" width="100%"/>
 
 | View | Visuals found in report metadata | Business purpose |
 | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ These field names were observed in the report layout; they are not independently
 <p>Documentation schematic, not a rendered dashboard screenshot.</p>
 </details>
 
-> The animations and schematic are documentation graphics, not rendered dashboard screenshots. The original editable report and supplied training files are included. The database script contains customer contact fields; the source data must be fictional and authorized for public sharing. The PBIX contains an embedded model and connection metadata; review source settings before connecting or refreshing.
+> The animations illustrate the analytical views, not actual dashboard values. Open the original PBIX file to explore the editable report.
 
 ## 03 / Data model
 
@@ -122,7 +122,7 @@ The original SQL solution is preserved as written. Task 2 uses 2024 despite a 20
 The supplied [database script](Resources/Mini%20Project%20-%20ECommerceDB%20Script.sql) and [SQL solution](Solution_Report/GraduateProjectSQlFile.sql) target MySQL 8.0+ syntax. Use a disposable, isolated database only.
 
 > [!CAUTION]
-> The supplied setup script drops an existing ECommerceDB database and several tables before recreating them. Do not run it on an instance that contains work you need. Tasks 3 and 4 in the solution update product prices and delete orders. The view and stored procedure require creation privileges. Execute and review each task individually.
+> The supplied setup script drops an existing ECommerceDB database and several tables before recreating them. Do not run it on an instance that contains work you need. Tasks 3 and 4 in the solution update product prices and delete orders. The view and stored procedure require creation privileges. Execute and review each task individually. The database contains customer contact fields; use only fictional or authorized data.
 
 ## 06 / Repository structure
 
@@ -153,7 +153,6 @@ The supplied [database script](Resources/Mini%20Project%20-%20ECommerceDB%20Scri
 
 <details>
 <summary><b>Scope and verification</b></summary>
-
 
 - Original assignment: SQL mini project and Power BI report design supplied as training material.
 - The report views and field names were inspected from the PBIX layout metadata. Power BI Desktop rendering and underlying DAX calculation logic were not independently tested here.
