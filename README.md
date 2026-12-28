@@ -1,32 +1,40 @@
 <div align="center">
 
-<img src="carto-project-overview.png" alt="Carto E-Commerce Analytics — MySQL and Power BI | Sales, Customer and Product Insights" width="100%"/>
+<img src="carto-hero.gif" alt="Carto E-commerce Intelligence: MySQL, Power BI, 7 tables, 15 SQL exercises and 3 analytical views" width="100%"/>
 
 ![MySQL](https://img.shields.io/badge/MySQL-Relational%20Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Report%20Design-F2C811?style=for-the-badge&logo=powerbi&logoColor=171717)
 ![SQL](https://img.shields.io/badge/SQL-15%20Exercises-1B6B5D?style=for-the-badge)
 
-**An e-commerce analytics training project focused on sales, customer behavior and product performance.**
+**From relational data to business insight.**
 
-[Report structure](#report-structure) · [Data model](#data-model) · [SQL exercises](#sql-exercises) · [Open the report](#open-the-report)
+A portfolio training project combining MySQL, analytical SQL and an editable Power BI report.
+
+[Report experience](#02--report-experience) · [Data model](#03--data-model) · [SQL analysis](#04--sql-analysis) · [Explore the project](#05--explore-the-project)
+
+[**Open Power BI file**](Solution_Report/Graduate_Project_Dashboard.pbix) &nbsp; | &nbsp; [**View SQL solution**](Solution_Report/GraduateProjectSQlFile.sql)
 
 </div>
 
-## 01 / Business objective
+---
 
-The project combines relational data analysis using MySQL with a Power BI report design for Carto E-Commerce. It explores three business questions:
+## 01 / Project at a glance
 
-- **Sales performance:** Which products, categories and locations contribute most to sales, and how do sales change over time?
-- **Customer behavior:** How do order frequency, spending, acquisition and churn status vary?
-- **Product performance:** How do price, units sold, category contribution and product profit compare?
+Carto E-Commerce explores what an online retailer can learn from its sales, customers and product portfolio. The project connects a seven-table MySQL database, analytical SQL exercises and an editable Power BI report.
 
-This is a training project rather than an assessment performed on a live merchant.
+| Business lens | Business question |
+| :--- | :--- |
+| **Sales performance** | Which products, categories and locations contribute most to sales, and how do sales change over time? |
+| **Customer analytics** | How do order frequency, spending, acquisition and churn status vary? |
+| **Product intelligence** | How do price, quantity sold, category contribution and product profit compare? |
 
-## Report structure
+> This is a training project rather than an assessment performed on a live merchant. The animated visuals are illustrations of the report structure and analytical focus, not numerical results.
+
+## 02 / Report experience
 
 The supplied Power BI report uses one report canvas, **E-Commerce Reports**, with four named bookmarks: a landing page, a summary report, a customers report and a products report. Buttons and bookmark states organize the three analytical views.
 
-<img src="report-structure.png" alt="Report design inventory: landing page and Summary, Customers, Products views; based on actual PBIX metadata, not a rendered dashboard" width="100%"/>
+<img src="carto-report-tour.gif" alt="Animated guide to the Summary, Customers and Products report views" width="100%"/>
 
 | View | Visuals found in report metadata | Business purpose |
 | :--- | :--- | :--- |
@@ -34,11 +42,26 @@ The supplied Power BI report uses one report canvas, **E-Commerce Reports**, wit
 | **02 · Customers** | Sales per customer, churn donut, average orders by order frequency, order-frequency distribution, new customers by month | Explore spending, acquisition and repeat-order patterns |
 | **03 · Products** | Price vs quantity scatter, category/product/month matrix, monthly category sales, category treemap, product profit bar chart | Compare the product portfolio and sales patterns |
 
-The report metadata also references DAX fields including **Total Sales**, **TotalProfit**, **ProfitMargin_Perc**, **DistinctCustomerNum**, **NewCustomers** and **Avg_Orders_per_Customer**. These names describe the model's fields, not validated measure definitions or numerical findings.
+### KPI and metric inventory
 
-> The image is a schematic based on the report metadata, not a rendered screenshot or reproduction of the report's results. The original editable report and supplied training files are included as a training project. The database script contains customer contact fields; the source data must be fictional and authorized for public sharing. The PBIX contains an embedded model and connection metadata; review source settings before connecting or refreshing.
+| Sales & profitability | Customers & retention |
+| :--- | :--- |
+| **Total Sales** | **DistinctCustomerNum** |
+| **TotalProfit** | **NewCustomers** |
+| **ProfitMargin_Perc** | **Avg_Orders_per_Customer** |
 
-## Data model
+These field names were observed in the report layout; they are not independently verified DAX definitions or numerical findings.
+
+<details>
+<summary><b>View the original report structure diagram</b></summary>
+<br/>
+<img src="report-structure.png" alt="Landing, Summary, Customers and Products views illustrated from PBIX metadata" width="100%"/>
+<p>Documentation schematic, not a rendered dashboard screenshot.</p>
+</details>
+
+> The animations and schematic are documentation graphics, not rendered dashboard screenshots. The original editable report and supplied training files are included. The database script contains customer contact fields; the source data must be fictional and authorized for public sharing. The PBIX contains an embedded model and connection metadata; review source settings before connecting or refreshing.
+
+## 03 / Data model
 
 The supplied MySQL schema contains **seven related tables**. Orders are at order-header grain and OrderDetails are at order-line grain.
 
@@ -66,7 +89,7 @@ erDiagram
 
 **Grain matters:** order-level revenue is summed from Orders; line-level revenue can be calculated from Quantity × UnitPrice. Do not sum order-header totals after joining directly to multiple order lines without accounting for the one-to-many relationship. The schema has separate order and delivery date keys.
 
-## SQL exercises
+## 04 / SQL analysis
 
 The original solution contains 15 numbered tasks using filters, multi-table joins, aggregation, subqueries, a view, a stored procedure, a CTE and window functions.
 
@@ -77,9 +100,18 @@ The original solution contains 15 numbered tasks using filters, multi-table join
 | Sales and delivery | Monthly sales, weekend orders, delivery duration, highest-quantity category |
 | Data modification | Electronics price increase and zero-total order deletion (training exercises) |
 
+**Technical skills demonstrated:** relational modeling · multi-table joins · aggregation · subqueries · views and stored procedures · CTEs · window ranking · Power BI report design · bookmark navigation.
+
+<details>
+<summary><b>Original SQL notes and edge cases</b></summary>
+
 The original SQL solution is preserved as written. Task 2 uses 2024 despite a 2004 comment, Task 12 checks delivery dates rather than a separate order status, Task 9 uses RANK (ties may return more than three entries), and Task 14 depends on the current date.
 
-## Open the report
+</details>
+
+## 05 / Explore the project
+
+### Power BI Desktop
 
 1. Open [Graduate_Project_Dashboard.pbix](Solution_Report/Graduate_Project_Dashboard.pbix) in Microsoft Power BI Desktop.
 2. Use the landing page and bookmark buttons to navigate the Summary, Customers and Products views.
@@ -89,13 +121,16 @@ The original SQL solution is preserved as written. Task 2 uses 2024 despite a 20
 
 The supplied [database script](Resources/Mini%20Project%20-%20ECommerceDB%20Script.sql) and [SQL solution](Solution_Report/GraduateProjectSQlFile.sql) target MySQL 8.0+ syntax. Use a disposable, isolated database only.
 
-**Safety:** the supplied setup script drops an existing ECommerceDB database and several tables before recreating them. Do not run it on an instance that contains work you need. Tasks 3 and 4 in the solution update product prices and delete orders. The view and stored procedure require creation privileges. Execute and review each task individually.
+> [!CAUTION]
+> The supplied setup script drops an existing ECommerceDB database and several tables before recreating them. Do not run it on an instance that contains work you need. Tasks 3 and 4 in the solution update product prices and delete orders. The view and stored procedure require creation privileges. Execute and review each task individually.
 
-## Repository contents
+## 06 / Repository structure
 
 ```text
-ecommerce-dashboard/
+01-Ecommerce_Dashboard/
 ├── README.md
+├── carto-hero.gif                # animated introduction
+├── carto-report-tour.gif         # animated view guide
 ├── carto-project-overview.png
 ├── report-structure.png
 ├── Resources/                  # training requirements and database script
@@ -108,18 +143,32 @@ ecommerce-dashboard/
     └── Graduate_Project_Dashboard.pbix
 ```
 
-## Scope and limitations
+| Resource | Open file |
+| :--- | :--- |
+| MySQL database setup | [Source SQL](Resources/Mini%20Project%20-%20ECommerceDB%20Script.sql) |
+| SQL assignment | [Markdown](Resources/Technical_Assignment_7.md) · [PDF](Resources/Technical_Assignment_7.pdf) |
+| Power BI requirements | [Requirements PDF](Resources/Powerbi%20requirments.pdf) |
+| SQL solution | [Solution SQL](Solution_Report/GraduateProjectSQlFile.sql) |
+| Power BI report | [Editable PBIX](Solution_Report/Graduate_Project_Dashboard.pbix) |
+
+<details>
+<summary><b>Scope and verification</b></summary>
+
 
 - Original assignment: SQL mini project and Power BI report design supplied as training material.
 - The report views and field names were inspected from the PBIX layout metadata. Power BI Desktop rendering and underlying DAX calculation logic were not independently tested here.
-- The six original files shown above are preserved unchanged alongside the two documentation graphics. The separate source artwork folder is not included.
+- The six original files shown above are preserved unchanged alongside the documentation graphics. The separate source artwork folder is not included.
 - The project demonstrates report navigation and chart selection. Unverified requirements such as row-level security, incremental refresh or parameter management are not presented as implemented features.
+
+</details>
 
 ---
 
 <div align="center">
 
 **Ahmed Saleh** · Data Analytics Portfolio
+
+MySQL · Power BI · Business Intelligence
 
 [GitHub profile](https://github.com/Ahmed-Analyst25)
 
