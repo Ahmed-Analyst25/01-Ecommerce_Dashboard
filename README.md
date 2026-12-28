@@ -36,7 +36,7 @@ The supplied Power BI report uses one report canvas, **E-Commerce Reports**, wit
 
 The report metadata also references DAX fields including **Total Sales**, **TotalProfit**, **ProfitMargin_Perc**, **DistinctCustomerNum**, **NewCustomers** and **Avg_Orders_per_Customer**. These names describe the model's fields, not validated measure definitions or numerical findings.
 
-> The image is a schematic based on the report metadata, not a rendered screenshot or reproduction of the report's results. The original editable report and supplied training files are included in this private repository. The database script contains customer contact fields, and the PBIX includes an embedded model and connection metadata; do not expose these files publicly unless their provenance and permission to share are confirmed.
+> The image is a schematic based on the report metadata, not a rendered screenshot or reproduction of the report's results. The original editable report and supplied training files are included as a training project. The database script contains customer contact fields; the source data must be fictional and authorized for public sharing. The PBIX contains an embedded model and connection metadata; review source settings before connecting or refreshing.
 
 ## Data model
 
