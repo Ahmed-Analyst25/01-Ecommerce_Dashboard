@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="carto-project-overview.png" alt="Carto E-Commerce Analytics — MySQL and Power BI | Sales, Customer and Product Insights" width="100%"/>
+<img src="Images%20and%20Backgrounds/carto-project-overview.png" alt="Carto E-Commerce Analytics — MySQL and Power BI | Sales, Customer and Product Insights" width="100%"/>
 
 ![MySQL](https://img.shields.io/badge/MySQL-Relational%20Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Report%20Design-F2C811?style=for-the-badge&logo=powerbi&logoColor=171717)
@@ -26,7 +26,7 @@ This is a training project rather than an assessment performed on a live merchan
 
 The supplied Power BI report uses one report canvas, **E-Commerce Reports**, with four named bookmarks: a landing page, a summary report, a customers report and a products report. Buttons and bookmark states organize the three analytical views.
 
-<img src="report-structure.png" alt="Report design inventory: landing page and Summary, Customers, Products views; based on actual PBIX metadata, not a rendered dashboard" width="100%"/>
+<img src="Images%20and%20Backgrounds/report-structure.png" alt="Report design inventory: landing page and Summary, Customers, Products views; based on actual PBIX metadata, not a rendered dashboard" width="100%"/>
 
 | View | Visuals found in report metadata | Business purpose |
 | :--- | :--- | :--- |
@@ -84,9 +84,9 @@ The original SQL solution is preserved as written. Task 2 uses 2024 despite a 20
 Use MySQL 8.0+ on a disposable local instance. The original full training database is not included in this public version. The schema-only copy removes the original destructive drop statements, and the small demo seed is independently authored fictional data. It is not the underlying PBIX dataset.
 
 1. Open a clean, isolated MySQL environment.
-2. Run [schema.sql](schema.sql) once to create the empty ecommercedb schema.
-3. Run [demo-seed.sql](demo-seed.sql) once to populate the fictional sample.
-4. Open [GraduateProjectSQlFile.sql](GraduateProjectSQlFile.sql) and run the analytical queries individually.
+2. Run [schema.sql](Resources/schema.sql) once to create the empty ecommercedb schema.
+3. Run [demo-seed.sql](Resources/demo-seed.sql) once to populate the fictional sample.
+4. Open [GraduateProjectSQlFile.sql](Solution_Report/GraduateProjectSQlFile.sql) and run the analytical queries individually.
 
 **Safety:** do not execute the full solution against a live database. Tasks 3 and 4 update product prices and delete orders. The view and stored procedure require creation privileges. The demo dataset is for query exploration only and will not reproduce the original dashboard's values.
 
@@ -95,11 +95,14 @@ Use MySQL 8.0+ on a disposable local instance. The original full training databa
 ```text
 ecommerce-dashboard/
 ├── README.md
-├── carto-project-overview.png
-├── report-structure.png
-├── schema.sql
-├── demo-seed.sql
-└── GraduateProjectSQlFile.sql
+├── Images and Backgrounds/
+│   ├── carto-project-overview.png
+│   └── report-structure.png
+├── Resources/
+│   ├── schema.sql
+│   └── demo-seed.sql
+└── Solution_Report/
+    └── GraduateProjectSQlFile.sql
 ```
 
 ## Scope and limitations
